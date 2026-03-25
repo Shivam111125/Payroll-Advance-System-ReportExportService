@@ -1,0 +1,24 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: REPORT-DOWNLOAD
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ReportExportService
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8762/eureka
+
+  instance:
+    prefer-ip-address: true
